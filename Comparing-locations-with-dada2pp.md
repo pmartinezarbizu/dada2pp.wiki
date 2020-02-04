@@ -1,4 +1,4 @@
-# Comparing locations with dada2pp
+
 by *Pedro Martinez Arbizu*
 
 > "This tutorial should be present
